@@ -4,6 +4,8 @@ Welcome to the Wedge-Mander wiki!
 **Gathering Format for Singleton**
 **Enthusiasts**
 
+Written By: Pedro Chavez and Edited by: Joshua Lopez
+
 Commander is an extremely popular format that many Magic: the Gathering (MtG)
 players enjoy at their local gaming store (LGS) or even in their homes with friends. It is a
 singleton format meaning that, besides basic lands, players can only have a single copy of each
