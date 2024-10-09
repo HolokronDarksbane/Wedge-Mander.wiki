@@ -799,27 +799,27 @@ M.F.R. - Mass Free Recursion
 97. Temple of the False God
 98. Terrain Generator
 99. The Biblioplex
-100.The Tabernacle at Pendrell Vale
-101.Three Tree City
-102.Throne of the High City
-103.Tolarian Academy
-104.Tomb Fortress
-105.Tomb of the Spirit Dragon
-106.Treasure Vault
-107.Trenchpost
-108.Tropical Island
-109.Tundra
-110.Tyrite Sanctum
-111.Ugin’s Labyrinth
-112.Underground Sea
-113.Untaidake, the Cloud Keeper
-114.Urza’s Mine
-115.Ursa’s Power Plant
-116.Urza’s Saga
-117.Urza’s Tower
-118.Valakut, the Molten Pinnacle
-119.Volcanic Island
-120.War Room
+100. The Tabernacle at Pendrell Vale 
+101. Three Tree City 
+102. Throne of the High City 
+103. Tolarian Academy 
+104. Tomb Fortress 
+105. Tomb of the Spirit Dragon 
+106. Treasure Vault 
+107. Trenchpost 
+108. Tropical Island 
+109. Tundra 
+110. Tyrite Sanctum 
+111. Ugin’s Labyrinth 
+112. Underground Sea 
+113. Untaidake, the Cloud Keeper 
+114. Urza’s Mine 
+115. Ursa’s Power Plant 
+116. Urza’s Saga 
+117. Urza’s Tower 
+118. Valakut, the Molten Pinnacle 
+119. Volcanic Island 
+120. War Room
 
 **Enchantments:**
 
