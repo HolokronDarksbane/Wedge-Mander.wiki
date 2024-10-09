@@ -1060,91 +1060,91 @@ M.F.R. - Mass Free Recursion
 97. Mystic Reflection
 98. Mystical Tutor
 99. Natural Balance
-100.Natural Order
-101.Nature’s Lore
-102.Obliterate
-103.Omen of Fire
-104.Open the Vaults
-105.Otherworldly Journey
-106.Parting Gust
-107.Past in Flames
-108.Pearl of Wisdom
-109.Peerless Recycling
-110.Perch Protection
-111.Planar Incision
-112.Portent of Calamity
-113.Pox
-114.Psychic Whorl
-115.Pull From Eternity
-116.Rally the Ancestors
-117.Ravages of War
-118.Reanimate
-119.Refurbish
-120.Reincarnation
-121.Reins of Power
-122.Replenish
-123.Response//Resurgence
-124.Restore Balance
-125.Resurgent Belief
-126.Resurrection
-127.Retether
-128.Rite of Ruin
-129.Roar of Reclamation
-130.Ruination
-131.Sacrifice
-132.Savage Beating
-133.Scales of Shale
-134.Scapeshift
-135.Season of Gathering
-136.Season of Loss
-137.Season of the Burrow
-138.Season of Weaving
-139.Semester’s End
-140.Sevinne’s Reclamation
-141.Scrollshift
-142.Seize the Day
-143.Show and Tell
-144.Siren’s Ruse
-145.Slip on the Ring
-146.Splash Portal
-147.Starfall Invocation
-148.Stitch Together
-149.Storm of Souls
-150.Surprise Deployment
-151.Synthetic Destiny
-152.Take the Bait
-153.Tectonic Break
-154.Teferi’s Protection
-155.Teferi’s Time Twist
-156.Tempt with Bunnies
-157.Tempt with Discovery
-158.Tempt with Immortality
-159.Tempt with Mayhem
-160.Tempt with Reflections
-161.Tempt with Vengeance
-162.Tempted by the Oriq
-163.Tendrils of Agony
-164.Three Dreams
-165.Three Visits
-166.Titanic Ultimatum
-167.Triumph of the Hordes
-168.Triumphant Reckoning
-169.Tsunami
-170.Turn to Mist
-171.Twincast
-172.Twinferno
-173.Unfinished Business
-174.Upheaval
-175.Vampiric Tutor
-176.Vanish Into Memory
-177.Victimize
-178.Voidwalk
-179.Wave of Vitriol
-180.Waves of Aggression
-181.Wear Down
-182.Wildfire
-183.Worldfire
-184.Worldly Tutor
+100. Natural Order 
+101. Nature’s Lore 
+102. Obliterate 
+103. Omen of Fire 
+104. Open the Vaults 
+105. Otherworldly Journey 
+106. Parting Gust 
+107. Past in Flames 
+108. Pearl of Wisdom 
+109. Peerless Recycling 
+110. Perch Protection 
+111. Planar Incision 
+112. Portent of Calamity 
+113. Pox 
+114. Psychic Whorl 
+115. Pull From Eternity 
+116. Rally the Ancestors 
+117. Ravages of War 
+118. Reanimate 
+119. Refurbish 
+120. Reincarnation 
+121. Reins of Power 
+122. Replenish 
+123. Response//Resurgence 
+124. Restore Balance 
+125. Resurgent Belief 
+126. Resurrection 
+127. Retether 
+128. Rite of Ruin 
+129. Roar of Reclamation 
+130. Ruination 
+131. Sacrifice 
+132. Savage Beating 
+133. Scales of Shale 
+134. Scapeshift 
+135. Season of Gathering 
+136. Season of Loss 
+137. Season of the Burrow 
+138. Season of Weaving 
+139. Semester’s End 
+140. Sevinne’s Reclamation 
+141. Scrollshift 
+142. Seize the Day 
+143. Show and Tell 
+144. Siren’s Ruse 
+145. Slip on the Ring 
+146. Splash Portal 
+147. Starfall Invocation 
+148. Stitch Together 
+149. Storm of Souls 
+150. Surprise Deployment 
+151. Synthetic Destiny 
+152. Take the Bait 
+153. Tectonic Break 
+154. Teferi’s Protection 
+155. Teferi’s Time Twist 
+156. Tempt with Bunnies 
+157. Tempt with Discovery 
+158. Tempt with Immortality 
+159. Tempt with Mayhem 
+160. Tempt with Reflections 
+161. Tempt with Vengeance 
+162. Tempted by the Oriq 
+163. Tendrils of Agony 
+164. Three Dreams 
+165. Three Visits 
+166. Titanic Ultimatum 
+167. Triumph of the Hordes 
+168. Triumphant Reckoning 
+169. Tsunami 
+170. Turn to Mist 
+171. Twincast 
+172. Twinferno 
+173. Unfinished Business 
+174. Upheaval 
+175. Vampiric Tutor 
+176. Vanish Into Memory 
+177. Victimize 
+178. Voidwalk 
+179. Wave of Vitriol 
+180. Waves of Aggression 
+181. Wear Down 
+182. Wildfire 
+183. Worldfire 
+184. Worldly Tutor
 
 **Planeswalkers (includes being prohibited from the command zone if it has a commander**
 **clause):**
