@@ -922,42 +922,42 @@ M.F.R. - Mass Free Recursion
 97. Rest in Peace
 98. Revel in Riches
 99. Rhystic Study
-100.Rhythm of the Wild
-101.Rogue Class
-102.Roots of Life
-103.Scald
-104.Scavenger’s Talent
-105.Search for Azcanta//Azcanta, the Sunken Ruin
-106.Share the Spoils
-107.Smothering Tithe
-108.Sneak Attack
-109.Solitary Confinement
-110.Splinter Twin
-111.Stasis - Oppressive
-112.Sterling Grove
-113.Sticky Fingers
-114.Stony Silence
-115.Storm the Vault//Vault of Catlacan
-116.The First Tyrannic War
-117.The Girl in the Fireplace
-118.Thousand-Year Storm
-119.Tiny Bones Joins Up
-120.Tombstone Stairwell
-121.Trace of Abundance
-122.Underworld Breach
-123.Uyopia Sprawl
-124.Valakut Exploration
-125.Vault 75: Middle School
-126.Virtue of Knowledge//Vantress Visions
-127.Virtue of Loyalty//Ardenvale Fealty
-128.Virtue of Persistence//Locthwain Scorn
-129.Virtue of Strength//Garenbrig Growth
-130.Waste Not
-131.Welcome to…//Jurassic Park
-132.Well Rested
-133.Wild Growth
-134.Wolfwillow Haven
-135.Zur’s Weirding
+100. Rhythm of the Wild 
+101. Rogue Class 
+102. Roots of Life 
+103. Scald 
+104. Scavenger’s Talent 
+105. Search for Azcanta//Azcanta, the Sunken Ruin 
+106. Share the Spoils 
+107. Smothering Tithe 
+108. Sneak Attack 
+109. Solitary Confinement 
+110. Splinter Twin 
+111. Stasis - Oppressive 
+112. Sterling Grove 
+113. Sticky Fingers 
+114. Stony Silence 
+115. Storm the Vault//Vault of Catlacan 
+116. The First Tyrannic War 
+117. The Girl in the Fireplace 
+118. Thousand-Year Storm 
+119. Tiny Bones Joins Up 
+120. Tombstone Stairwell 
+121. Trace of Abundance 
+122. Underworld Breach 
+123. Uyopia Sprawl 
+124. Valakut Exploration 
+125. Vault 75: Middle School 
+126. Virtue of Knowledge//Vantress Visions 
+127. Virtue of Loyalty//Ardenvale Fealty 
+128. Virtue of Persistence//Locthwain Scorn 
+129. Virtue of Strength//Garenbrig Growth 
+130. Waste Not 
+131. Welcome to…//Jurassic Park 
+132. Well Rested 
+133. Wild Growth 
+134. Wolfwillow Haven 
+135. Zur’s Weirding 
 
 **Instants/Sorceries:**
 
