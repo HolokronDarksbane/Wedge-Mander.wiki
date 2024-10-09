@@ -410,378 +410,293 @@ M.F.R. - Mass Free Recursion
 97. Elvish Spirit Guide
 98. Elvish Warmaster
 99. Ember Swallower
-100.Emrakul, the Aeon Torn
-101.Emrakul,The Promised End
-102.Emrakul, The World Anew
-103.Empyreal Archangel
-104.Endurance
-105.Erayo, Soratami Ascendant//Erayo’s Essence
-106.Etali, Primal Rage
-107.Ethersworn Canonist
-108.Evelyn, the Covetous
-109.Evolution Sage
-110.Ezio, Brash Novice
-111.Ezuri, Renegade Leader
-112.False Prophet
-113.Fauna Shaman
-114.Fear of Missing Out
-115.Feasting Troll King
-116.Feldon of the Third Path
-117.Finneas, Ace Archer
-118.Flowerfoot Swordmaster
-119.Forest Dryad
-120.Forgotten Ancient
-121.Fury
-122.Gaddock Teeg
-123.Galea, Kindler of Hope
-124.Genesis Hydra
-125.Genestealer Patriarch
-126.Gev, Scaled Scorch
-127.Ghalta, Primal Hunger
-128.Ghalta and Mavren
-129.Ghalta, Stampede Tyrant
-130.Ghostly Dancers
-131.Ghostly Keybearer
-132.Gideon’s Avenger
-133.Gisa, Glorious Ressurector
-134.Gishath, Sun’s Avatar
-135.Glarb, Calamity’s Augur
-136.Glistener Elf
-137.Glowing One
-138.Gluttonous Hellkite
-139.Goblin Anarchomancer
-140.Goblin Assassin
-141.Goblin Guide
-142.Goblin Lackey
-143.Goblin Matron
-144.Goblin Piledriver
-145.Goblin Recruiter
-146.Goblin Sharpshooter
-147.Goblin Trashmaster
-148.Goblin Welder
-149.Godo, Bandit Lord
-150.Goldbug, Humanity’s Ally//Goldbug, Scrappy Scout
-151.Goldspan Dragon
-152.Goreclaw, Terror of Qal Sisma
-153.Gorion, Wise Mentor
-154.Grand Abolisher
-155.Grief
-156.Grimgrin, Corpse-borne
-157.Guide of Souls
-158.Hajar, Loyal Bodyguard
-159.Haywire Mite
-160.Hazel of the Rootbloom
-161.Hazel’s Brewmaster
-162.Heartfire Hero
-163.Hearthborn Battler
-164.Hedron Crab
-165.Heliod, God of the Sun
-166.Heliod, Sun-Crowned
-167.Hellkite Charger
-168.Herald of Hoofbeats
-169.Herald of Slaanesh
-170.Honored Dreyleader
-171.Hooded Hydra
-172.Hugs, Grisly Guardian
-173.Hullbreacher
-174.Hungry Lynx
-175.Hylda of the Icy Crown
-176.Illuna, Apex of Wishes
-177.Ink-Eyes, Servant of Oni
-178.Inquisitive Glimmer
-179.Insidious Fungus
-180.Iona, Shield of Emeria
-181.Iridescent Vinelasher
-182.Iroas, God of Victory
-183.Isai, Ojutai Dragonspeaker
-184.Jackdaw Savior
-185.Jacked Rabbit
-186.Jacob Hauken, Inspector
-187.Jaxis, the Troublemaker
-188.Jin-Gitaxias
-189.Jin-Gitaxias, Core Augur
-190.Jin-Gitaxias, Progress Tyrant
-191.Jinnie Fay, Jetmir’s Second
-192.Jolene, the Plunder Queen
-193.Jorn, God of Winter//Kaldring, the Rimestaff
-194.Kalonian Hydra
-195.Karametra, God of Harvests
-196.Karazikar, the Eye Tyrant - WCC
-197.Karrthus, Tyrant of Jund
-198.Kastral, the Windcrested
-199.Kavu Predator
-200.Keldon Firebombers
-201.Kellan, the Fae-Blooded
-202.Kemba, Kha Enduring
-203.Keranos, God of Storms
-204.Kibo, Uktabi Prince
-205.Kiki-Jiki, Mirror Breaker
-206.Kitsa, Otterball Elite
-207.Klauth, Unrivaled Ancient
-208.Knight Exemplar
-209.Knight of the Reliquary
-210.Kodama of the East Tree
-211.Koll, the Forgemaster
-212.Kona, Rescue Beastie
-213.Korvold, Fae-Cursed King
-214.Kroxa, Titan of Death’s Hunger
-215.Kruphix, God of Horizons
-216.Kutzil, Malamet Exemplar
-217.Laelia, the Blade Reforged
-218.Laughing Jasper Flint
-219.Leonin Shikari
-220.Leovold, Emissary of Trest
-221.Lightning Runner
-222.Lily Bowen, Raging Grandma
-223.Long River Lurker
-224.Lord Xander, the Collector
-225.Losheel, Clockwork Scholar
-226.Loyal Warhound
-227.Luminous Broodmoth
-228.Lumra, Bellow of the Woods
-229.Lys Alana Bowmaster
-230.Mabel, Heir to Cragflame
-231.Magus of the Balance
-232.Magus of the Moon
-233.Maha, Its Feathers Night
-234.Managorger Hydra
-235.Marionette Apprentice
-236.Marionette Master
-237.Marisi, Breaker of the Coil
-238.Marrow-Gnawer
-239.Marvin, Murderous Mimic
-240.Mayael the Anima
-241.Mikaeus, the Unhallowed
-242.Mirroring Dragon
-243.Missy
-244.Mogis, God of Slaughter
-245.Moraug, Fury of Akoum
-246.Mr. Foxglove
-247.Ms. Bumbleflower
-248.Muerra, Trash Tactician
-249.Muxus, Goblin Grandee
-250.Myojin of Infinite Rage
-251.Myojin of Life’s Web
-252.Myojin of Cryptic Dreams
-253.Myrel, Shield of Argive
-254.Nadu, Winged Wisdom
-255.Nalfeshnee
-256.Narset, Enlightened Master
-257.Nekusar, the Mindrazer
-258.Niko, Light of Hope
-259.Niv-Mizzet, Parun
-260.Norin, Swift Survivalist
-261.Notion Thief
-262.Numa, Joraga Chieftain
-263.Numot, the Devastator
-264.Nylea, God of the Hunt
-265.Nylea, Keen-Eyed
-266.Nyxbloom Ancient
-267.Obeka, Splitter of Seconds
-268.Octomancer
-269.Ogre Slumlord
-270.Ohran Frostfang
-271.Oloro, Ageless Ascetic
-272.Omnath, Locus of Rage
-273.Omo, Queen of Vesuva
-274.Ornery Tumblewagg
-275.Orphans of the Wheat
-276.Overlord of the Hauntwoods
-277.Pack Leader
-278.Palani’s Hatcher
-279.Pantlaza, Sun-Favored
-280.Parnesse, the Subtle Brush
-281.Paranormal Analyst
-282.Pashalik Mons
-283.Pester Mite
-284.Phantom Steed
-285.Phelia, Exuberant Shepherd
-286.Phenax, God of Deception
-287.Phlage, Titan of Fire’s Fury
-288.Phyrexian Metamorph
-289.Pirated Copy
-290.Pitiless Plunderer - TMST
-291.Platinum Angel
-292.Platinum Emperion
-293.Plumecreed Mentor
-294.Poison-Tip Archer
-295.Polywog Prodigy
-296.Preeminent Captain
-297.Priest of Titania
-298.Primordial Hydra
-299.Prince of Thralls
-300.Prophet of Kruphix
-301.Prosperous Bandit
-302.Protean Hulk
-303.Protean Hydra
-304.Puresteel Paladin
-305.Purphoros, Bronze-Blooded
-306.Purphoros, God of the Forge
-307.Pyreswipe Hawk
-308.Quartzwood Crasher
-309.Ragavan, Nimble Pilferer
-310.Railway Brawler
-311.Raiyuu, Storm’s Edge
-312.Rashmi and Ragavan
-313.Rat Colony
-314.Ratadrabik of Urborg
-315.Razorkin Needlehead
-316.Realm Razer
-317.Realmwalker
-318.Reinforced Ronin
-319.Relentless Rats
-320.Reluctant Role Model
-321.Rescue Retriever
-322.Robber of the Rich
-323.Rofellos, Llanowar Emissary
-324.Roon of the Hidden Realm
-325.Rootpath Purifier
-326.Rose Room Treasurer
-327.Rottonmouth Viper
-328.Roughshod Duo
-329.Ruin Crab
-330.Rune-Tail, Kitsune Ascendent
-331.Ruric Thar, the Unbowed
-332.Sakashima, the Impostor
-333.Sakashima’s Protégé
-334.Sakashima’s Student
-335.Sakura-Tribe Elder
-336.Salvation Swan
-337.Samurai of the Pale Curtain
-338.Sauron, the Dark Lord
-339.Savage Ventmaw
-340.Scourge of the Throne
-341.Seasoned Warrenguard
-342.Seedborn Muse
-343.Seraphic Steed
-344.Serra Ascendent
-345.Serra’s Emissary
-346.Scion of the Ur-Dragon
-347.Screaming Nemesis
-348.Scurry Oak
-349.Serra Redeemer
-350.Shadowborn Apostle
-351.Shalai, Voice of Plenty
-352.Shield Broker
-353.Shoreline Looter
-354.Shrike Force
-355.Silent Hallcreeper
-356.Simian Spirit Guide
-357.Skirk Prospector
-358.Skittering Cicada
-359.Slicer, Hired Muscle
-360.Slippery Bogbonder
-361.Sméagol, Helpful Guide
-362.Solemn Simulacrum
-363.Solitude
-364.Soltari Visionary
-365.Soul of Windgrace
-366.Spawnwrithe
-367.Spellbook Vendor
-368.Springheart Nantuko
-369.Squirrel Mob
-370.Sram, Senior Edificer
-371.Starnheim Aspirant
-372.Steelburr Champion
-373.Stigma Lasher
-374.Stoic Angel
-375.Stonebrow, Krosan Hero
-376.Stormbreaker
-377.Stormcatch Mentor
-378.Stormsplitter
-379.Storm-kiln Artist
-380.Surtland Elementalist
-381.Swashbuckler Extraordinaire
-382.Subtlety
-383.Sun Quan, Lord of Wu
-384.Sundering Titan
-385.Sunspine Lynx
-386.Sylvan Messenger
-387.Sylvan Primordial
-388.Sylvia Brightspear
-389.Syr Konrad, the Grim
-390.Tanazir Quandrix
-391.Taurean Mauler
-392.Tectonic Hellion
-393.Templar Knight
-394.Tempting Wurm
-395.Tendershoot Dryad
-396.Tergrid, God of Fright
-397.Terisian Mindbreaker
-398.Tesak, Judith’s Hellhound
-399.Terror of Towashi
-400.Tetsuo, Impereal Champion - FSNMC
-401.Thantis, the Warweaver
-402.Thassa, Deep-Dwelling
-403.Thassa, God of the Sea
-404.Thassa’s Oracle
-405.The Beamtown Bullies
-406.The Flood of Mars
-407.The Infamous Cruelclaw
-408.The Jolly Balloon Man
-409.The Mindskinner
-410.The Mind Render
-411.The Necrobloom
-412.The Odd Acorn Gang
-413.The Peregrine Dynamo
-414.The Rani
-415.The Valeyard
-416.The Wandering Rescuer
-417.Thornvault Forager
-418.Thought Shucker
-419.Thrasios, Triton Hero
-420.Three Tree Scribe
-421.Titan of Littjara
-422.Titania, Nature’s Force
-423.Toby, Beastie Befriender
-424.Trailtracker Scout
-425.Triplicate Titan
-426.Triskaidekaphile
-427.Twenty-Toed Toad
-428.Twining Twins//Swift Spiral
-429.Ultra Magnus, Tactician
-430.Undercity Scrounger
-431.Unstoppable Slasher
-432.Uro, Titan of Nature’s Wrath
-433.Valgavoth’s Faithful
-434.Valki, God of Lies//Tibalt, Cosmic Impostor
-435.Valley Flamecaller
-436.Valley Floodcaller
-437.Valley Mightcaller
-438.Valley Questcaller
-439.Valley Rotcaller
-440.Vaultborn Tyrant
-441.Vein Ripper
-442.Vexing Shusher
-443.Vigor
-444.Vihaan, GoldWaker – TMTS, TMV
-445.Voice of Resurgence
-446.Voice of the Blessed
-447.Vorinclex, Voice of Hunger – Overly Oppressive, TMV
-448.Vraska, the Silencer
-449.Vren, the Relentless
-450.Warden of the Inner Sky
-451.Warren Soultrader
-452.Whiskervale Forerunner
-453.Wilson, Refined Grizzly
-454.Woe Strider
-455.Woodfall Primus
-456.Worthy Knight
-457.Wyleth, Soul of Steel
-458.Xenagos, God of Revels
-459.Xolatoyac, the Smiling Flood
-460.Yawgmoth, Thran Physician
-461.Yedora, Grave Gardener - MFR
-462.Yes Man, Personal Securitron
-463.Ygra, Eater of All
-464.Yorion, Sky Nomad
-465.Zacama, Primal Calamity
-466.Zada, Hedron Grinder
-467.Zerium, Golden Wind
-468.Zinnia, Valley’s Voice
-469.Zo-Zu, the Punisher
-470.Zur, Eternal Schemer
-471.Zur the Enchanter
+100. Emrakul, the Aeon Torn 
+101. Emrakul,The Promised End 
+102. Emrakul, The World Anew 
+103. Empyreal Archangel 
+104. Endurance 
+105. Erayo, Soratami Ascendant//Erayo’s Essence 
+106. Etali, Primal Rage 
+107. Ethersworn Canonist 
+108. Evelyn, the Covetous 
+109. Evolution Sage 
+110. Ezio, Brash Novice 
+111. Ezuri, Renegade Leader 
+112. False Prophet 
+113. Fauna Shaman 
+114. Fear of Missing Out 
+115. Feasting Troll King 
+116. Feldon of the Third Path 
+117. Finneas, Ace Archer 
+118. Flowerfoot Swordmaster 
+119. Forest Dryad 
+120. Forgotten Ancient
+121. Fury 
+122. Gaddock Teeg 
+123. Galea, Kindler of Hope 
+124. Genesis Hydra 
+125. Genestealer Patriarch 
+126. Gev, Scaled Scorch 
+127. Ghalta, Primal Hunger 
+128. Ghalta and Mavren 
+129. Ghalta, Stampede Tyrant 
+130. Ghostly Dancers 
+131. Ghostly Keybearer 
+132. Gideon’s Avenger 
+133. Gisa, Glorious Ressurector 
+134. Gishath, Sun’s Avatar 
+135. Glarb, Calamity’s Augur 
+136. Glistener Elf 
+137. Glowing One 
+138. Gluttonous Hellkite 
+139. Goblin Anarchomancer 
+140. Goblin Assassin 
+141. Goblin Guide 
+142. Goblin Lackey 
+143. Goblin Matron
+144. Goblin Piledriver 
+145. Goblin Recruiter 
+146. Goblin Sharpshooter 
+147. Goblin Trashmaster 
+148. Goblin Welder 
+149. Godo, Bandit Lord 
+150. Goldbug, Humanity’s Ally//Goldbug, Scrappy Scout 
+151. Goldspan Dragon 
+152. Goreclaw, Terror of Qal Sisma 
+153. Gorion, Wise Mentor 
+154. Grand Abolisher 
+155. Grief 
+156. Grimgrin, Corpse-borne 
+157. Guide of Souls 
+158. Hajar, Loyal Bodyguard 
+159. Haywire Mite 
+160. Hazel of the Rootbloom 
+161. Hazel’s Brewmaster 
+162. Heartfire Hero 
+163. Hearthborn Battler 
+164. Hedron Crab 
+251. Myojin of Life’s Web 
+252. Myojin of Cryptic Dreams 
+253. Myrel, Shield of Argive 
+254. Nadu, Winged Wisdom 
+255. Nalfeshnee 
+256. Narset, Enlightened Master 
+257. Nekusar, the Mindrazer 
+258. Niko, Light of Hope 
+259. Niv-Mizzet, Parun 
+260. Norin, Swift Survivalist 
+261. Notion Thief 
+262. Numa, Joraga Chieftain 
+263. Numot, the Devastator 
+264. Nylea, God of the Hunt 
+265. Nylea, Keen-Eyed 
+266. Nyxbloom Ancient 
+267. Obeka, Splitter of Seconds 
+268. Octomancer 
+269. Ogre Slumlord 
+270. Ohran Frostfang
+271. Oloro, Ageless Ascetic 
+272. Omnath, Locus of Rage 
+273. Omo, Queen of Vesuva 
+274. Ornery Tumblewagg 
+275. Orphans of the Wheat 
+276. Overlord of the Hauntwoods 
+277. Pack Leader 
+278. Palani’s Hatcher 
+279. Pantlaza, Sun-Favored 
+280. Parnesse, the Subtle Brush 
+281. Paranormal Analyst 
+282. Pashalik Mons 
+283. Pester Mite 
+284. Phantom Steed 
+285. Phelia, Exuberant Shepherd 
+286. Phenax, God of Deception 
+287. Phlage, Titan of Fire’s Fury 
+288. Phyrexian Metamorph 
+289. Pirated Copy 
+290. Pitiless Plunderer - TMST 
+291. Platinum Angel 
+292. Platinum Emperion 
+293. Plumecreed Mentor 
+294. Poison-Tip Archer 
+295. Polywog Prodigy 
+296. Preeminent Captain 
+297. Priest of Titania 
+298. Primordial Hydra 
+299. Prince of Thralls 
+300. Prophet of Kruphix 
+301. Prosperous Bandit 
+302. Protean Hulk 
+303. Protean Hydra 
+304. Puresteel Paladin 
+305. Purphoros, Bronze-Blooded 
+306. Purphoros, God of the Forge 
+307. Pyreswipe Hawk 
+308. Quartzwood Crasher 
+309. Ragavan, Nimble Pilferer 
+310. Railway Brawler 
+311. Raiyuu, Storm’s Edge 
+312. Rashmi and Ragavan 
+313. Rat Colony 
+314. Ratadrabik of Urborg 
+315. Razorkin Needlehead 
+316. Realm Razer 
+317. Realmwalker 
+318. Reinforced Ronin 
+319. Relentless Rats 
+320. Reluctant Role Model 
+321. Rescue Retriever 
+322. Robber of the Rich 
+323. Rofellos, Llanowar Emissary 
+324. Roon of the Hidden Realm 
+325. Rootpath Purifier 
+326. Rose Room Treasurer 
+327. Rottonmouth Viper 
+328. Roughshod Duo 
+329. Ruin Crab 
+330. Rune-Tail, Kitsune Ascendent 
+331. Ruric Thar, the Unbowed 
+332. Sakashima, the Impostor 
+333. Sakashima’s Protégé 
+334. Sakashima’s Student 
+335. Sakura-Tribe Elder 
+336. Salvation Swan 
+337. Samurai of the Pale Curtain 
+338. Sauron, the Dark Lord 
+339. Savage Ventmaw 
+340. Scourge of the Throne 
+341. Seasoned Warrenguard 
+342. Seedborn Muse 
+343. Seraphic Steed 
+344. Serra Ascendent 
+345. Serra’s Emissary 
+346. Scion of the Ur-Dragon 
+347. Screaming Nemesis 
+348. Scurry Oak 
+349. Serra Redeemer 
+350. Shadowborn Apostle 
+351. Shalai, Voice of Plenty 
+352. Shield Broker 
+353. Shoreline Looter 
+354. Shrike Force 
+355. Silent Hallcreeper 
+356. Simian Spirit Guide 
+357. Skirk Prospector 
+358. Skittering Cicada 
+359. Slicer, Hired Muscle 
+360. Slippery Bogbonder 
+361. Sméagol, Helpful Guide 
+362. Solemn Simulacrum 
+363. Solitude 
+364. Soltari Visionary 
+365. Soul of Windgrace 
+366. Spawnwrithe 
+367. Spellbook Vendor 
+368. Springheart Nantuko 
+369. Squirrel Mob 
+370. Sram, Senior Edificer 
+371. Starnheim Aspirant 
+372. Steelburr Champion 
+373. Stigma Lasher 
+374. Stoic Angel 
+375. Stonebrow, Krosan Hero 
+376. Stormbreaker 
+377. Stormcatch Mentor 
+378. Stormsplitter 
+379. Storm-kiln Artist 
+380. Surtland Elementalist 
+381. Swashbuckler Extraordinaire 
+382. Subtlety 
+383. Sun Quan, Lord of Wu 
+384. Sundering Titan 
+385. Sunspine Lynx 
+386. Sylvan Messenger 
+387. Sylvan Primordial 
+388. Sylvia Brightspear 
+389. Syr Konrad, the Grim 
+390. Tanazir Quandrix 
+391. Taurean Mauler 
+392. Tectonic Hellion 
+393. Templar Knight 
+394. Tempting Wurm 
+395. Tendershoot Dryad 
+396. Tergrid, God of Fright 
+397. Terisian Mindbreaker 
+398. Tesak, Judith’s Hellhound 
+399. Terror of Towashi 
+400. Tetsuo, Imperial Champion - FSNMC 
+401. Thantis, the Warweaver 
+402. Thassa, Deep-Dwelling 
+403. Thassa, God of the Sea 
+404. Thassa’s Oracle 
+405. The Beamtown Bullies 
+406. The Flood of Mars 
+407. The Infamous Cruelclaw 
+408. The Jolly Balloon Man 
+409. The Mindskinner 
+410. The Mind Render 
+411. The Necrobloom 
+412. The Odd Acorn Gang 
+413. The Peregrine Dynamo 
+414. The Rani 
+415. The Valeyard 
+416. The Wandering Rescuer 
+417. Thornvault Forager 
+418. Thought Shucker 
+419. Thrasios, Triton Hero 
+420. Three Tree Scribe 
+421. Titan of Littjara 
+422. Titania, Nature’s Force 
+423. Toby, Beastie Befriender 
+424. Trailtracker Scout 
+425. Triplicate Titan 
+426. Triskaidekaphile 
+427. Twenty-Toed Toad 
+428. Twining Twins//Swift Spiral 
+429. Ultra Magnus, Tactician 
+430. Undercity Scrounger 
+431. Unstoppable Slasher 
+432. Uro, Titan of Nature’s Wrath 
+433. Valgavoth’s Faithful 
+434. Valki, God of Lies//Tibalt, Cosmic Impostor 
+435. Valley Flamecaller 
+436. Valley Floodcaller 
+437. Valley Mightcaller 
+438. Valley Questcaller 
+439. Valley Rotcaller 
+440. Vaultborn Tyrant 
+441. Vein Ripper 
+442. Vexing Shusher 
+443. Vigor 
+444. Vihaan, GoldWaker – TMTS, TMV 
+445. Voice of Resurgence 
+446. Voice of the Blessed 
+447. Vorinclex, Voice of Hunger – Overly Oppressive, TMV 
+448. Vraska, the Silencer 
+449. Vren, the Relentless 
+450. Warden of the Inner Sky 
+451. Warren Soultrader 
+452. Whiskervale Forerunner 
+453. Wilson, Refined Grizzly 
+454. Woe Strider 
+455. Woodfall Primus 
+456. Worthy Knight 
+457. Wyleth, Soul of Steel 
+458. Xenagos, God of Revels 
+459. Xolatoyac, the Smiling Flood 
+460. Yawgmoth, Thran Physician 
+461. Yedora, Grave Gardener - MFR 
+462. Yes Man, Personal Securitron 
+463. Ygra, Eater of All 
+464. Yorion, Sky Nomad 
+465. Zacama, Primal Calamity 
+466. Zada, Hedron Grinder 
+467. Zerium, Golden Wind 
+468. Zinnia, Valley’s Voice 
+469. Zo-Zu, the Punisher 
+470. Zur, Eternal Schemer 
+471. Zur the Enchanter 
+
 
 **Lands:**
 
