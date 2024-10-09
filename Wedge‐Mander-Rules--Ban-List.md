@@ -595,7 +595,7 @@ M.F.R. - Mass Free Recursion
 282.Pashalik Mons
 283.Pester Mite
 284.Phantom Steed
-285. Phelia, Exuberant Shepherd
+285.Phelia, Exuberant Shepherd
 286.Phenax, God of Deception
 287.Phlage, Titan of Fire’s Fury
 288.Phyrexian Metamorph
